@@ -1,7 +1,7 @@
 import {useState} from "react"
 import axios from "axios"
 
-const API="http://localhost:8000"
+const API="https://vamshireddypp-navagraha-api.hf.space"
 const ERA_COLORS={"Stone Age":"#888780","Roman Era":"#D85A30","Industrial":"#378ADD","Digital":"#7F77DD","Space Age":"#1D9E75"}
 
 export default function Dashboard({profile}){
