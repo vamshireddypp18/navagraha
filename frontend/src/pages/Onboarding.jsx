@@ -1,7 +1,7 @@
 import { useState } from "react"
 import axios from "axios"
 
-const API = "http://localhost:8000"
+import { API } from "../config.js"
 const CITIES = {
   "Hyderabad":{lat:17.385,lng:78.4867},
   "Mumbai":{lat:19.076,lng:72.8777},
